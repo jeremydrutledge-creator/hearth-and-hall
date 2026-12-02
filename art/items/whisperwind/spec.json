@@ -10,7 +10,7 @@
  "subtitle": "Weapon (longbow), very rare (requires attunement)",
  "paragraphs": [
   "The arrows of this pale bow never stay gone for long. Each one rides the wind back to its owner's quiver, and the bow itself seems to breathe when it is drawn.",
-  "You gain a +2 bonus to attack and damage rolls made with this magic weapon. It deals 2d8 piercing damage instead of 1d8. Your attacks with it ignore half cover and three-quarters cover, and each arrow you fire with it returns to your quiver at the end of your turn.",
+  "You gain a +2 bonus to attack and damage rolls made with this magic weapon. It deals 2d8 piercing damage. Your attacks with it ignore half cover and three-quarters cover, and each arrow you fire with it returns to your quiver at the end of your turn.",
   {
    "lead": "Charges.",
    "text": "The bow has 3 charges. It regains all expended charges daily at dawn. You can expend 1 charge to use one of the following properties."
@@ -25,7 +25,7 @@
   },
   {
    "lead": "Starfall Arrow.",
-   "text": "When you hit a creature with an attack from this bow, the arrow bursts with starlight. The target takes an extra 4d6 radiant damage, and the next attack roll made against it before the end of your next turn has advantage."
+   "text": "When you hit a creature with an attack from this bow, the arrow bursts with starlight. The target takes an extra 4d6 radiant damage, and your next attack roll made against it before the end of your next turn has advantage."
   }
  ],
  "body_size": 36,

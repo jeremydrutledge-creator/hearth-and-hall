@@ -5,7 +5,7 @@
 ## Totals
 
 - **project-files:** 89 files · 410,292 words · 2,264 KB
-- **images (player-safe):** 94 files · 89,933 KB
+- **images (player-safe):** 94 files · 89,932 KB
 - **images-sealed (DM only):** 6 files · 5,195 KB
 
 ## Minimum set (if the project's knowledge limit is hit)
@@ -214,7 +214,7 @@ Upload these first. Swap in the next act's chapters (`sealed__chapters__act2__*`
 | `art__items__silver-carriage-clock.jpg` | 1,107 KB |  | Player-safe image |
 | `art__items__walnut-case-clock.jpg` | 988 KB |  | Player-safe image |
 | `art__items__whisper-stones.jpg` | 943 KB |  | Player-safe image |
-| `art__items__whisperwind-sheet.jpg` | 1,379 KB |  | Player-safe image |
+| `art__items__whisperwind-sheet.jpg` | 1,377 KB |  | Player-safe image |
 | `art__items__whisperwind__parchment.jpg` | 1,003 KB |  | Player-safe image |
 | `art__items__whisperwind__whisperwind-bow.jpg` | 289 KB |  | Player-safe image |
 | `player__maps__emberford-city.jpg` | 324 KB |  | Player-safe image |
