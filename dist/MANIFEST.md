@@ -5,7 +5,7 @@
 ## Totals
 
 - **project-files:** 89 files · 410,292 words · 2,264 KB
-- **images (player-safe):** 90 files · 86,664 KB
+- **images (player-safe):** 91 files · 87,263 KB
 - **images-sealed (DM only):** 6 files · 5,195 KB
 
 ## Minimum set (if the project's knowledge limit is hit)
@@ -163,7 +163,7 @@ Upload these first. Swap in the next act's chapters (`sealed__chapters__act2__*`
 | `art__portraits__npc-107-dot-fenwick.jpg` | 945 KB |  | Player-safe image |
 | `art__portraits__npc-108-molly-hatch-blue-dress.jpg` | 830 KB |  | Player-safe image |
 | `art__portraits__npc-108-molly-hatch-housekeeper.jpg` | 802 KB |  | Player-safe image |
-| `art__portraits__npc-108-molly-hatch-maid.jpg` | 788 KB |  | Player-safe image |
+| `art__portraits__npc-108-molly-hatch-maid.jpg` | 760 KB |  | Player-safe image |
 | `art__portraits__npc-109-lord-allard-standing.jpg` | 906 KB |  | Player-safe image |
 | `art__portraits__npc-109-lord-allard.jpg` | 1,206 KB |  | Player-safe image |
 | `art__portraits__npc-110-gerald-corbett.jpg` | 986 KB |  | Player-safe image |
@@ -195,6 +195,7 @@ Upload these first. Swap in the next act's chapters (`sealed__chapters__act2__*`
 | `art__scenes__ch02-the-patient-owl.jpg` | 1,129 KB |  | Player-safe image |
 | `art__scenes__ch04-bargerace-finish.jpg` | 1,162 KB |  | Player-safe image |
 | `art__scenes__ch04-the-rope-and-raft.jpg` | 1,206 KB |  | Player-safe image |
+| `art__scenes__elven-longbow-ranger.jpg` | 628 KB |  | Player-safe image |
 | `art__scenes__s06-allard-house.jpg` | 878 KB |  | Player-safe image |
 | `art__scenes__s06-allard-study.jpg` | 900 KB |  | Player-safe image |
 | `art__scenes__s06-assembly-rooms.jpg` | 1,030 KB |  | Player-safe image |
